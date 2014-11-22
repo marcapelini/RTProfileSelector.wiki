@@ -66,6 +66,8 @@ Now that you have a "**Generic BW**" custom profile, we can check that our rule 
 
 Voilà! It should be B&W again.
 
+![](images/bw_version.png)
+
 If you really want to make sure our rule is working, you may close RawTherapee, delete the sidecar **P1090268.RW2.pp3** file from the folder, run RT once again and see that the image opens in black and white.
 
 ***
