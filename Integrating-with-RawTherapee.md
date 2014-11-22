@@ -33,3 +33,4 @@ Now that you have RTProfileSelector properly installed on your computer, you nee
 
 ***
 Previous page: [[Installation|Installing-RTProfileSelector]]
+Next page: [[Creating Rules for custom profile selection|Creating-Rules-for-profile-selection]]
