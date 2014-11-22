@@ -11,6 +11,25 @@
 
 ***
 
+* For Windows, just place **RTProfileSelector.exe** in root of the folder where you extracted the "source" zip file (in the example above, that would be "**C:\RTProfileSelector**")
+
+* For Linux (Ubuntu), you will have to compile the source and copy the executable binary to the same folder where the configuration (_.ini_) files are located.
+
+ * Make sure you have a C++ compiler available:
+
+    $ sudo apt-get update  
+    $ sudo apt-get install g++  
+
+ * Open a terminal, go to the "source/RTProfileSelector" folder and type:
+
+    $ g++ -Wall -std=c++0x  RTProfileSelector.cpp -o RTProfileSelector
+
+  This will generate **RTProfileSelector** executable, which you will have to copy to the folder where you placed the configuration files.
+
+![](images/ubuntu_src_dir.png)
+
+***
+
 * Install **exiftools**
 
  "[Exiftools](http://www.aldeid.com/wiki/Exiftool) is a tool that manipulates meta information on pictures (reads, writes and edits meta information)".  I have used it to extract Exif fields from RAW files so that RTPS can have access to a variety of keys recorded by the camera. These keys and their values are what RTPS uses for its "rules".
