@@ -3,9 +3,13 @@
  * For Linux you probably want to download the "**Source code**" (either zip or **tar.gz**) only and compile it into a binary (more on that later)
 ![](images/releases.png)
 
+***
+
 * Unpack the source to a folder on your computer:
  * On my Windows computer I have unzipped the "source" at "**C:\RTProfileSelector**"
  * On my Linux computer I have unzipped the "source" at "**/home/mc/Tools**" ("mc" is my username on the Ubuntu machine)
+
+***
 
 * Install **exiftools**
 
@@ -18,3 +22,5 @@
     $ sudo apt-get install perl  
     $ sudo apt-get install libimage-exiftool-perl  
 
+***
+Next page: [[Integrating with RawTherapee|Integrating-with-RawTherapee]] 
