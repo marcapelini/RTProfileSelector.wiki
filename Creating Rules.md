@@ -1,5 +1,16 @@
 If you have correctly installed RTProfileSelector and configured RawTherapee, you can now proceed to creating your own rules.
 
+Rules are defined in a file named **RTProfileSelectorRules.ini**. RTProfileSelectorRules.ini is a simple INI-style file where each section must be named for one of your custom profiles, and the entries are the Exif keys and respective values which you want to match the particular profile.
+
+There can be as many sections in **RTProfileSelectorRules.ini** as you wish, and you can have more than one section with the same name, but with a different set of Exif fields (that is, different rules), if you want to set up the same profile for use with different cameras, or for a different combination of Exif fields.
+
+There can be as many fields in a single rule section as you wish. If there are different rules which match a particular image file, RTPS will pick up the most restrictive one, that is, the one with the greater number of 
+filtering fields. 
+
+***
+
+### Creating a rule
+
 The principle is simple: 
 * You enable RTPS's "view Exif info" mode 
 * Run RPTS (from within RawTherapee) an a photo for which you want to create a rule, that is, automatically assign a profile based on Exif information
@@ -10,7 +21,7 @@ Let's go through all this one step at a time. To better follow this part of the 
 
 ***
 
-* In RTPSs installation folder, open the file **RTProfileSelector.ini** with a text editor and enable the **ViewExifKeys** entry (be sure to save it before next step):
+* In RTPSs installation folder, open the file **RTProfileSelector.ini** with a text editor and enable the **ViewExifKeys** entry (be sure to save it before next step). Note: you only need this to have access to the Exif fields for the particular image you want to create the rule for, so you will probably want to **disable** it again once you're done with creating the rule.  
 ![](images/rtps_viewexif.png)
 
 ***
@@ -53,6 +64,12 @@ Now that you have a "**Generic BW**" custom profile, we can check that our rule 
 
 ![](images/call_rtps.png)
 
-Voilà!
+Voilà! It should be B&W again.
+
+![](images/bw_version.png)
 
 If you really want to make sure our rule is working, you may close RawTherapee, delete the sidecar **P1090268.RW2.pp3** file from the folder, run RT once again and see that the image opens in black and white.
+
+***
+
+Previous page: [[Integrating with RawTherapee|Integrating-with-RawTherapee]]
