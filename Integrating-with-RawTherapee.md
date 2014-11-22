@@ -1,4 +1,4 @@
-Now that you have RTProfileSelector properly installed on your computer, you need to make some changes in RawTherapee so that it knows that you want to user RTProfileSelector  as your custom profile builder.
+Now that you have RTProfileSelector properly installed on your computer, you need to make some changes in RawTherapee so that it knows that you want it to use RTProfileSelector  as your _custom profile builder_.
 
 *** 
 
@@ -18,7 +18,7 @@ Now that you have RTProfileSelector properly installed on your computer, you nee
 ![](images/save_default.png)
 
   * Give this profile any name you want (in this example, I named it "My Default Profile":
-![](my_def_prof.png)
+![](images/my_def_prof.png)
 
   * Go back in the "Preferences" dialogue and select "My Default Profile" (it will appear under the "My Profiles" submenu) as the default processing profile for RAW photos:
 ![](images/my_def_prof_dialog.png)
