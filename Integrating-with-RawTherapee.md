@@ -29,7 +29,7 @@ Now that you have RTProfileSelector properly installed on your computer, you nee
 
   Open **RTProfileSelector.ini** and add/uncomment the key "RTCustomProfilesPath" and enter the full path name for the custom profiles folder. Here's where I located mine on my Windows computer:
 ![](images/rtps_customfolder.png)
-(hint: open a Windows Explorer window, type "%appdata%\..\Local" and locate RawTheraee's data folder and within it the "profiles folder").
+(hint: open a Windows Explorer window, type in "**%appdata%\\..\Local**", locate RawTheraee's data folder and within it the "**profiles**" folder!).
 
 ***
 Previous page: [[Installation|Installing-RTProfileSelector]]
