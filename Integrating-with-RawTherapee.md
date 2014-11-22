@@ -12,7 +12,7 @@ Now that you have RTProfileSelector properly installed on your computer, you nee
 
  * Make sure you **have at least one** custom profile ("My Profiles" in RT) and that it is **set as your default** profile.  This is necessary for RTPS to automatically detect the folder where RT stores its custom profiles, so that you can later assign rules for them.  If you don't have any custom profiles, or your current default profile is not a custom one, you can enter that information manually in RTPS's configuration file (see below), but the automatic method is preferable.
 
-  Here is how you can create a custom profile and assign it as your default:
+  Here is how you can create a custom profile and assign it as your default (if that's not already the case for you):
 
   * Open any RAW file that supposedly is a good candidate for a "normal" or "regular" photo (for which a default profile would be a good starting point), then click the "Save current profile" button:
 ![](images/save_default.png)
@@ -22,6 +22,14 @@ Now that you have RTProfileSelector properly installed on your computer, you nee
 
   * Go back in the "Preferences" dialogue and select "My Default Profile" (it will appear under the "My Profiles" submenu) as the default processing profile for RAW photos:
 ![](images/my_def_prof_dialog.png)
+
+***
+
+ * Alternatively, if for any reason you don't want to use a custom profile as your default, you can skip the steps above and edit **RTProfileSelector.ini** entering the folder where RT stores your custom profiles.  Note that this information is dependent on your installation, version of RT, and operating system, so the automatic method above is to be preferred. 
+
+  Open **RTProfileSelector.ini** and add/uncomment the key "RTCustomProfilesPath" and enter the full path name for the custom profiles folder. Here's where I located mine on my Windows computer:
+![](images/rtps_customfolder.png)
+(hint: open a Windows Explorer window, type "%appdata%\..\Local" and locate RawTheraee's data folder and within it the "profiles folder").
 
 ***
 Previous page: [[Installation|Installing-RTProfileSelector]]
