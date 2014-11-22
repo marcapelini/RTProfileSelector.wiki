@@ -10,7 +10,7 @@
 * Install **exiftools**
 
  "[Exiftools](http://www.aldeid.com/wiki/Exiftool) is a tool that manipulates meta information on pictures (reads, writes and edits meta information)".  I have used it to extract Exif fields from RAW files so that RTPS can have access to a variety of keys recorded by the camera. These keys and their values are what RTPS uses for its "rules".
- * For Windows you should download exiftool (zip file) from http://www.sno.phy.queensu.ca/~phil/exiftool/index.html. Then just unzip it and place "exiftool(-k).exe" in the same folder as you placed RTProfileSelector itself.  You then have to **manually rename **"exiftool(-k).exe" as "**exiftool.exe**" so that RTPS can correctly find and execute it:
+ * For Windows you should download exiftool (zip file) from http://www.sno.phy.queensu.ca/~phil/exiftool/index.html. Then just unzip it and place "exiftool(-k).exe" in the same folder as you placed RTProfileSelector itself.  You then have to **manually rename** "exiftool(-k).exe" as "**exiftool.exe**" so that RTPS can correctly find and execute it:
 ![](images/rtps_folder.png)
  * For Ubuntu, the easiest way is to install from packages:
 
