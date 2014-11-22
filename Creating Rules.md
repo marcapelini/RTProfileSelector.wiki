@@ -21,7 +21,7 @@ Let's go through all this one step at a time. To better follow this part of the 
 
 ***
 
-* In RTPSs installation folder, open the file **RTProfileSelector.ini** with a text editor and enable the **ViewExifKeys** entry (be sure to save it before next step):
+* In RTPSs installation folder, open the file **RTProfileSelector.ini** with a text editor and enable the **ViewExifKeys** entry (be sure to save it before next step). Note: you only need this to have access to the Exif fields for the particular image you want to create the rule for, so you will probably want to **disable **it again once you're done with creating the rule.  
 ![](images/rtps_viewexif.png)
 
 ***
