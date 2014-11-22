@@ -27,7 +27,7 @@ Now that you have RTProfileSelector properly installed on your computer, you nee
 
  * Alternatively, if for any reason you don't want to use a custom profile as your default, you can skip the steps above and edit **RTProfileSelector.ini** entering the folder where RT stores your custom profiles.  Note that this information is dependent on your installation, version of RT, and operating system, so the automatic method above is to be preferred. 
 
-  Open **RTProfileSelector.ini** and add/uncomment the key "RTCustomProfilesPath" and enter the full path name for the custom profiles folder. Here's where I located mine on my Windows computer:
+  Open **RTProfileSelector.ini** and add/uncomment the key "RTCustomProfilesPath" and enter the full path name for the custom profiles folder. Here's where I located the folder on my Windows install:
 ![](images/rtps_customfolder.png)
 (hint: open a Windows Explorer window, type in "**%appdata%\\..\Local**", locate RawTheraee's data folder and within it the "**profiles**" folder!).
 
