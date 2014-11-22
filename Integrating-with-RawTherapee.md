@@ -8,5 +8,20 @@ Now that you have RTProfileSelector properly installed on your computer, you nee
   * And here my Ubuntu configuration:
 ![](images/rt_cpp_ubuntu.png)
 
+*** 
+
+ * Make sure you **have at least one** custom profile ("My Profiles" in RT) and that it is **set as your default** profile.  This is necessary for RTPS to automatically detect the folder where RT stores its custom profiles, so that you can later assign rules for them.  If you don't have any custom profiles, or your current default profile is not a custom one, you can enter that information manually in RTPS's configuration file (see below), but the automatic method is preferable.
+
+  Here is how you can create a custom profile and assign it as your default:
+
+  * Open any RAW file that supposedly is a good candidate for a "normal" or "regular" photo (for which a default profile would be a good starting point), then click the "Save current profile" button:
+![](images/save_default.png)
+
+  * Give this profile any name you want (in this example, I named it "My Default Profile":
+![](my_def_prof.png)
+
+  * Go back in the "Preferences" dialogue and select "My Default Profile" (it will appear under the "My Profiles" submenu) as the default processing profile for RAW photos:
+![](images/my_def_prof_dialog.png)
+
 ***
 Previous page: [[Installation|Installing-RTProfileSelector]]
