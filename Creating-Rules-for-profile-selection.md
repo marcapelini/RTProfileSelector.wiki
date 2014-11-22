@@ -6,7 +6,7 @@ The principle is simple:
 * Look for any Exif keys that might be useful for the rule you want to create
 * Create a rule in RPPS's rule file, associating a given custom profile to a set of Exif keys and values, so that any of your photos whose Exif matches the same criterion will be assigned the same processing profile
 
-Let's go through all this one step at a time.
+Let's go through all this one step at a time. To better follow this part of the tutorial, I suggest you use the [sample photo](https://github.com/marcapelini/RTProfileSelector/blob/master/samples/P1090268.RW2) which I have provided in the project's "samples" folder. Though nothing of artistic value, it was taken with my Panasonic GM1 set to monochrome, and that's the base for the rule we will be creating.
 
 ***
 
@@ -27,11 +27,9 @@ Let's go through all this one step at a time.
 
 ***
 
-First, make sure you already have a custom profile that you want to be automatically assigned the first time you open a file in RT.  What prompted me to write RTPS was my need that any photos that I had originally taken in black & white were shown in B&W the first time they were opened in RT.
+Of course, our rule will only work if we have a matching profile, but chances are you don't have one named "Generic BW", so in the steps above you must have seen the colour version of the sample photo. So, let's now go through the process of making the custom profile needed for the rule we've just created:
 
-So, let's create a simple B&W custom profile in RT. To better follow this part of the tutorial, I suggest you use the [sample photo](https://github.com/marcapelini/RTProfileSelector/blob/master/samples/P1090268.RW2) which I have provided in the project's "samples" folder. Though nothing of artistic value, it was taken with my Panasonic GM1 set to monochrome, so it is a good ckeck to make sure you understand how profile rules work.
-
-* Open any RAW photo that you have at hand (it doesn't matter whether it was taken in B&W), and manually assign one of the bundled BW profiles:
+* Open the provided RAW file and manually assign one of the bundled BW profiles:
 
 ![](images/br_prof_sel.png)
 
@@ -39,5 +37,22 @@ So, let's create a simple B&W custom profile in RT. To better follow this part o
 
 ![](images/br_prof_save.png)
 
-Now that you have a "**Generic BW**" custom profile, we can proceed with creating our rule.
 ***
+
+Now that you have a "**Generic BW**" custom profile, we can check that our rule is working.
+
+* Clear the BW profile that we have manually assigned. Right-click on the image thumbnail and select "Processing profile operations|Clear":
+
+![](images/clear_profile.png)
+
+* The photo should be shown in colour once again:
+
+![](images/colour_version.png)
+
+* Now you can force RTPS run on the image again, by right-clicking on the thumbnail and selecting "Processing profile operations|Custom Profile Builder":
+
+![](images/call_rtps.png)
+
+Voilà!
+
+If you really want to make sure our rule is working, you may close RawTherapee, delete the sidecar **P1090268.RW2.pp3** file from the folder, run RT once again and see that the image opens in black and white.
