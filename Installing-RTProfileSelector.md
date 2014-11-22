@@ -13,7 +13,8 @@
  * For Windows you should download exiftool (zip file) from http://www.sno.phy.queensu.ca/~phil/exiftool/index.html. Then just unzip it and place "exiftool(-k).exe" in the same folder as you placed RTProfileSelector itself.  You then have to **manually rename **"exiftool(-k).exe" as "**exiftool.exe**" so that RTPS can correctly find and execute it:
 ![](images/rtps_folder.png)
  * For Ubuntu, the easiest way is to install from packages:
-    $ sudo apt-get update
-    $ sudo apt-get install perl
-    $ sudo apt-get install libimage-exiftool-perl
+
+    $ sudo apt-get update  
+    $ sudo apt-get install perl  
+    $ sudo apt-get install libimage-exiftool-perl  
 
