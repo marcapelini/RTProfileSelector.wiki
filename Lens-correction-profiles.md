@@ -4,7 +4,7 @@ So, how do you create your own distortion profile files? Read on!
 
 ***
 
-* First you need to shoot a number of test photos covering a range of focal lengths with a given zoom lens (if you're profiling a prime lens, of course you will need only one photo!). 
+First you need to shoot a number of test photos covering a range of focal lengths with a given zoom lens (if you're profiling a prime lens, of course you will need only one photo!). 
   * Your subject must be at a reasonable distance ("_infinity_") from the camera
   * The subject must have both horizontal and vertical lines, especially near the edges of the frame, so that you can use these lines as guides to be sure the amount of correction applied properly corrects a particular photo
   * The photos must cover the whole range of focal lengths of your lens (that is just one photo for a prime, of course). The more intermediate focal length samples you have, the greater the precision you will achieve in your final profile. Be sure you have sample photos for both ends of a zoom lens, which typically are the ones with the greatest distortion levels.
