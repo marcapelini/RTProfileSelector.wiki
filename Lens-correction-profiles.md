@@ -29,7 +29,7 @@ Here is my lens distortion profile for the 12-32mm lens.  Notice that the keys a
 
 My profile above ended up with 12 different entries, each with the amount that I though would best correct the distortion levels I was seeing at the given focal length. There's no need to shoot as many photos as I did, but the more samples you have, the more accurate the correction will be. RTPS will _interpolate_ over any missing focal lengths, so, if I happen to shoot a photo at **19mm** (which is not listed in the profile above), RTPS will calculate the amount to be applied as "**-0.050**".
 
-That's all there is to it! Now every time I open a photo taken with the 12-32mm lens, at any focal length (not just the ones in the profile), the distortion correction amount will be automatically assigned a value to correct  the lens intrinsic distortion.
+That's all there is to it! Now every time I open a photo taken with the 12-32mm lens, at any focal length (not just the ones in the profile), the distortion correction amount in RT will be automatically assigned a value to correct the lens intrinsic distortion.
 
 By the way, notice that in the image above there's also a file named "**lens.DML-LX5.ini**".  This is my profile for the Panasonic LX-5, a lovely compact camera that I had. Since it was a fixed-lens camera, there was no "Lens ID" Exif field that I could use.  When the "Lens ID" is missing in the Exif, RTPS will assume the photo was taken with a fixed-lens camera, and will look for a profile named "**lens._Camera Model Name_.ini**".
 
