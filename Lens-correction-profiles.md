@@ -22,7 +22,7 @@ Lets take as an example the Panasonic 12-32mm F3.5-5.6, which is a small Micro 4
 
 ***
 
-* Under the "**Lens Profile**s" folder, create a file named **lens._LENS ID_.ini**, where LENS ID is the value for the Exif field "**Lens ID**", or, in the case of a _fixed-lens camera_ (such as a compact camera), the "_Camera Model Name_".  Remember that you can get these values by enabling the [[ViewExifKeys entry|Creating-Rules]] in RTPS's configuration file.
+* Under the "**Lens Profiles**" folder, create a file named **lens._LENS ID_.ini**, where LENS ID is the value for the Exif field "**Lens ID**", or, in the case of a _fixed-lens camera_ (such as a compact camera), the "_Camera Model Name_".  Remember that you can get these values by enabling the [[ViewExifKeys entry|Creating-Rules]] in RTPS's configuration file.
 
 Here is my lens distortion profile for the 12-32mm lens.  Notice that the keys are the focal lengths from my test shots, and the values are the amount of distortion correction that I had to apply:
 ![](images/lens_distort_profile.png)
@@ -31,4 +31,8 @@ My profile above ended up with 12 different entries, each with the amount that I
 
 That's all you need to do! Now every time I open a photo taken with the 12-32mm lens, at any focal length (not just the ones in the profile), the distortion correction amount will be automatically assigned a value to correct for the distortion.
 
-By the way, noticed that in the image above there's also a file named "**lens.DML-LX5.ini**".  This is my profile for the Panasonic LX-5, a lovely compact camera that I had. Since it was a fixed-lens camera, there was no "Lens ID" Exif field that I could use.  When the "Lens ID" is missing in the Exif, RTPS will assume the photo was taken with a fixed-lens camera, and will look for a profile named "**lens._Camera Model Name_.ini**".
+By the way, notice that in the image above there's also a file named "**lens.DML-LX5.ini**".  This is my profile for the Panasonic LX-5, a lovely compact camera that I had. Since it was a fixed-lens camera, there was no "Lens ID" Exif field that I could use.  When the "Lens ID" is missing in the Exif, RTPS will assume the photo was taken with a fixed-lens camera, and will look for a profile named "**lens._Camera Model Name_.ini**".
+
+***
+
+Previous page: [[Creating rules|Creating-Rules]]
