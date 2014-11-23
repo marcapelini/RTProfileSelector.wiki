@@ -1,4 +1,4 @@
-Some quick tutorials to help with installing, configuring and using RTProfileSelector
+Some quick tutorials to help with install, configure and use _RTProfileSelector_
 * [[Installation|Installing-RTProfileSelector]]
 * [[Integrating with RawTherapee|Integrating-with-RawTherapee]]
 * [[Creating rules|Creating-Rules]]
