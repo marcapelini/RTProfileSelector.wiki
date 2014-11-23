@@ -36,6 +36,32 @@ Let's go through all this one step at a time. To better follow this part of the 
 
 ![](images/rules_ini.png)
 
+Note: There can be any number of rules pointing to the same processing profile. In my case, I also have B&W photos from two other cameras that I want to be given the same "Generic BW" profile, so my actual rules file looks something like this:
+
+    [Generic BW.pp3]
+    Camera Model Name=DMC-GM1
+    Photo Style=Monochrome
+
+    [Generic BW.pp3]
+    Camera Model Name=DMC-LX5
+    Film Mode=Dynamic (B&W)
+
+    [Generic BW.pp3]
+    Camera Model Name=DMC-GF1
+    Color Effect=Black & White
+
+All three cameras are from the same maker (Panasonic), and mark their "black and white" modes quite differently, so I needed three different rules to use the same profile. That's why you will have to look at the Exif fields from you own camera and see which fields might correspond to a particular rule that you want to create.
+
+Just to illustrate one more point about rules: RTPS will select the **most restrictive** match, that is, the matching rule with the greater number of fields.  With this in mind, I was able to create one more rule for my GF1, which at one point I converted to infrared: I wanted the B&W photos taken with the GF1 **before** the conversion to use the "Generic BW" and the ones taken **after** the conversion to be assigned **another profile** (which I call "Infrared BW").  Since the camera still puts out the same Exif information as before, I had to use the fact that, after the conversion to infrared, I set a custom white balance in the camera, so here's the extra rule that I have for the GF1:
+
+    [Infrared BW.pp3]
+    Camera Model Name=DMC-GF1
+    Color Effect=Black & White
+    White Balance=Manual
+    Color Temp Kelvin=5300
+
+Simple and yet flexible!
+
 ***
 
 Of course, our rule will only work if we have a matching profile, but chances are you don't have one named "Generic BW", so in the steps above you must have seen the colour version of the sample photo. So, let's now go through the process of making the custom profile needed for the rule we've just created:
