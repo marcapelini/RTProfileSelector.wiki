@@ -73,3 +73,5 @@ If you really want to make sure our rule is working, you may close RawTherapee, 
 ***
 
 Previous page: [[Integrating with RawTherapee|Integrating-with-RawTherapee]]
+
+Next page: [[Creating your own lens distortion profiles|Lens-correction-profiles]]
