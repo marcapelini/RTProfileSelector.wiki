@@ -13,26 +13,26 @@ filtering fields.
 
 The principle is simple: 
 * You enable RTPS's "view Exif info" mode 
-* Run RPTS (from within RawTherapee) an a photo for which you want to create a rule, that is, automatically assign a profile based on Exif information
+* Run RPTS (from within RawTherapee) on a photo for which you want to create a rule, that is, automatically assign a profile based on Exif information
 * Look for any Exif keys that might be useful for the rule you want to create
-* Create a rule in RPPS's rule file, associating a given custom profile to a set of Exif keys and values, so that any of your photos whose Exif matches the same criterion will be assigned the same processing profile
+* Create a rule in RPPS's rules file, associating a given custom profile to a set of Exif keys and values, so that any of your photos whose Exif matches the same criterion will be assigned the same processing profile
 
-Let's go through all this one step at a time. To better follow this part of the tutorial, I suggest you use the [sample photo](https://github.com/marcapelini/RTProfileSelector/blob/master/samples/P1090268.RW2) which I have provided in the project's "samples" folder. Though nothing of artistic value, it was taken with my Panasonic GM1 set to monochrome, and that's the base for the rule we will be creating.
+Let's go through all this one step at a time. To better follow this part of the tutorial, I suggest you use the sample photo (_P1090268.RW2_) which I have provided in the project's "**samples**" folder. Though nothing of artistic value, it was taken with my Panasonic GM1 set to monochrome, and that's the base for the rule we will be creating.
 
 ***
 
-* In RTPSs installation folder, open the file **RTProfileSelector.ini** with a text editor and enable the **ViewExifKeys** entry (be sure to save it before next step). Note: you only need this to have access to the Exif fields for the particular image you want to create the rule for, so you will probably want to **disable** it again once you're done with creating the rule.  
+* In RTPS's installation folder, open the file **RTProfileSelector.ini** with a text editor and enable the **ViewExifKeys** entry (be sure to save it before next step). Note: you only need this to have access to the Exif fields for the particular image you want to create the rule for, so you will probably want to **disable** it again once you're done with creating the rule.  
 ![](images/rtps_viewexif.png)
 
 ***
 
-* Open the **provided sample** RAW file with RawTherapee.  If everything went right, a text editor window should open with the contents of a text file containing the Exif keys and values extracted from the photo:
+* Open the **provided sample** RAW file with RawTherapee.  If everything went right, a text editor window should open with the contents of a text file showing the Exif keys and values extracted from the photo:
 
 ![](images/exif_fields.png)
 
 ***
 
-* Each camera model, even from the same maker, will mark differently photos taken in their monochrome/B&W modes.  So for our rule we need to locate the "**Camera Model Name**" and some other key that might convey the information that the picture was taken in B&W. In the case of the GM1, this proved to be the "**Photo Style**" key. Since we want photos from this camera and just like this one to be shown in black and white in RT, here we have our rule in the **RTProfileSelectorRules.ini** file:
+* Each camera model, even from the same maker, will mark differently photos taken in their monochrome/B&W modes.  So for our rule we need to locate the "**Camera Model Name**" and some other key that might convey the information that the picture was taken in B&W. In the case of the GM1, this proved to be the "**Photo Style**" key. Since we want photos taken in B&W with this camera to be shown in black and white in RT, our simple rule includes both the GM1 "camera model" and the monochrome "photo style":
 
 ![](images/rules_ini.png)
 
