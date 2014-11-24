@@ -14,13 +14,13 @@ Now that you have RTProfileSelector properly installed on your computer, you nee
 
   Here is how you can create a custom profile and assign it as your default (if that's not already the case for you):
 
-  * Open any RAW file that supposedly is a good candidate for a "normal" or "regular" photo (for which a default profile would be a good starting point), then click the "Save current profile" button:
+  * Open any raw file that supposedly is a good candidate for a "normal" or "regular" photo (for which a default profile would be a good starting point), then click the "Save current profile" button:
 ![](images/save_default.png)
 
   * Give this profile any name you want (in this example, I named it "My Default Profile":
 ![](images/my_def_prof.png)
 
-  * Go back in the "Preferences" dialogue and select "My Default Profile" (it will appear under the "My Profiles" submenu) as the default processing profile for RAW photos:
+  * Go back in the "Preferences" dialogue and select "My Default Profile" (it will appear under the "My Profiles" submenu) as the default processing profile for raw photos:
 ![](images/my_def_prof_dialog.png)
 
 ***
