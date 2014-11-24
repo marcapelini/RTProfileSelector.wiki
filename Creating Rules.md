@@ -26,7 +26,7 @@ Let's go through all this one step at a time. To better follow this part of the 
 
 ***
 
-* Open the **provided sample** RAW file with RawTherapee.  If everything went right, a text editor window should open with the contents of a text file showing the Exif keys and values extracted from the photo:
+* Open the **provided sample** raw file with RawTherapee.  If everything went right, a text editor window should open with the contents of a text file showing the Exif keys and values extracted from the photo:
 
 ![](images/exif_fields.png)
 
@@ -66,7 +66,7 @@ Simple and yet flexible!
 
 Of course, our rule will only work if we have a matching profile, but chances are you don't have one named "Generic BW", so in the steps above you must have seen the colour version of the sample photo. So, let's now go through the process of making the custom profile needed for the rule we've just created:
 
-* Open the provided RAW file and manually assign one of the bundled BW profiles:
+* Open the provided raw file and manually assign one of the bundled BW profiles:
 
 ![](images/br_prof_sel.png)
 
