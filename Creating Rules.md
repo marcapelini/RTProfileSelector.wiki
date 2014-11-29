@@ -138,7 +138,7 @@ The basic rule format (KEY=VALUE) provides for comparison of the **exact** value
     Focal Length= 40mm ~ *
 	
 * **Value list**: Defines a list of possible values to be matched for a field.  Each values must be separated by a "|" (pipe) character. The "values" themselves can be simple values or any combination the above negation or range operators.
- * Matches cameras DMC-GM1 or DMC-GX1:
+ * Matches cameras DMC-GM1 or DMC-GX1 or DMC-GX7:
  
     Camera Model Name=DMC-GM1|DMC-GX1|DMC-GX7	
 	
