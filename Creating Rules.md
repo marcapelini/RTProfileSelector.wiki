@@ -1,6 +1,8 @@
 If you have correctly installed RTProfileSelector and configured RawTherapee, you can now proceed to creating your own rules.
 
-Rules are defined in a file named **RTProfileSelectorRules.ini**. RTProfileSelectorRules.ini is a simple INI-style file where each section must be named for one of your custom profiles, and the entries are the Exif keys and respective values which you want to match the particular profile. Besides simply matching the keys to the exact values from the Exif information, as of RTPS 1.0.2 you can also define more complex rules: you can _negate_ a value, compare _numeric ranges_, and _lists of values_.  
+Rules are defined in a file named **RTProfileSelectorRules.ini**. RTProfileSelectorRules.ini is a simple INI-style file where each section must be named for one of your custom profiles, and the entries are the Exif keys and respective values which you want to match the particular profile. 
+
+Besides simply matching the keys to the exact values from the Exif information, as of RTPS 1.0.2 you can also define more complex rules: you can _negate_ a value, compare _numeric ranges_, and _lists of values_.  
 
 There can be as many sections in **RTProfileSelectorRules.ini** as you wish, and you can have more than one section with the same name, but with a different set of Exif fields (that is, different rules), if you want to set up the same profile for use with different cameras, or for a different combination of Exif fields.
 
