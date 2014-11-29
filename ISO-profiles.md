@@ -42,9 +42,9 @@ Now that you have a number of partial profiles for noise reduction, you can asso
 * Create a file named **iso._YOUR CAMERA MODEL_.ini**, where *_YOUR CAMERA MODEL_* must be the value reported in the Exif field "**Camera Model Name**" for your camera
 * Assign one of your noise partial profiles to different ISO values
  * The profile will be applied to any image of the **same or greater ISO**. 
- * Note that, in my example below, images with an ISO value below 400 were't assigned a profile, so they will have none applied by RTPS.
- * Also note that I have included the folder name which I chose above when saving my profiles. If you saved yours at the root level of RT's custom profile folder, you only have to declare the **.pp3** file name here.
- * Lastly, I have programmed RTPS to always first look for the partial profiles in RT's custom folder and, if it can't find them there, to look in RTPS's "ISO Profiles" folder, so you have two option of where to keep you noise partial profiles. Take your pick.
+ * Note that, in my example below, images with an ISO value **below 400** were't assigned a profile, so they will have none applied by RTPS.
+ * Also note that I have included, before the file name, the folder name ("_Noise Profiles_") which I chose above when saving my profiles. If you saved yours at the root level of RT's custom profile folder, you only have to declare the **.pp3** file name here, of course.
+ * Lastly, I have programmed RTPS to always **first** look for the partial profiles in **RT's custom folder** and, if it can't find them there, to look in RTPS's own "ISO Profiles" folder, so you have two option of where to keep you noise partial profiles. Take your pick.
 
 Here's an example for my Panasonic GM1:
 
