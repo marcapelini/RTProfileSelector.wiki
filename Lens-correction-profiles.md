@@ -35,4 +35,4 @@ By the way, notice that in the image above there's also a file named "**lens.DML
 
 ***
 
-Previous page: [[Creating rules|Creating-Rules]]
+Previous page: [[ISO Profiles|ISO-profiles]]
