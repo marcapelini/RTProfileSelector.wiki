@@ -7,6 +7,7 @@ To use this feature you have to:
 ***
 
 * Open an image for which you think some degree of noise correction should be applied, and set the controls in RT to taste:
+
 ![](images/noise_reduction.png)
 
 * For noisy images, you may want to also change the demosaicing method. For higher noise images, I particularly like the **igv** algorithm:
