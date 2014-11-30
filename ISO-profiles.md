@@ -61,9 +61,10 @@ For ISO-based profiles, RTPS works on the assumption that the .pp3 profiles that
 	[ISO Profile Sections]
 	Directional Pyramid Denoising=1
 	Impulse Denoising=1
+	RAW=1
 	RAW Bayer=1
+	RAW X-Trans
 	Sharpening=1
-
 
 ***
 
