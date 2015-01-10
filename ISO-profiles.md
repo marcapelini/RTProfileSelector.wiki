@@ -68,6 +68,6 @@ For ISO-based profiles, RTPS works on the assumption that the .pp3 profiles that
 
 ***
 
-Previous page: [[Partial-Profile-Rules|Partial-Profile-Rules]]
+Previous page: [[Partial profile rules|Partial-Profile-Rules]]
 
 Next page: [[Creating your own lens distortion profiles|Lens-correction-profiles]]
