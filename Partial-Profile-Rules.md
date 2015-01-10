@@ -12,22 +12,22 @@ The steps for creating a partial profile rule are the same as for normal rules, 
 
 ***
 
-I have thousands of photos taken with a Canon Powershot G9. I is an oldish (2008) compact camera, which din't automatically correct for lens distortion, chromatic aberration and vigneting.  Here's a photo taken at the lens' widest setting, showing its typical barrel distortion. Notice that the lens correction controls in RT have assumed their default values, that is, no correction is being applied: 
+I have thousands of photos taken with a Canon Powershot G9. I is an oldish (2008) compact camera, which didn't automatically correct for lens distortion, chromatic aberration or vignetting.  Here's a photo taken at the lens' widest setting, showing its typical barrel distortion. Notice that the lens correction controls in RT have assumed their default values, that is, no correction is being applied: 
 ![](images/part_prof_no_lcp.png)
 
 ***
 
-* I have downloaded an LCP ("lens correction profile") for the Canon Porwershot G9 which, when selected in RT, corrects both the lens geometrical distortion and vigneting. So let's select the right profile for my camera: 
+* I have downloaded an LCP ("lens correction profile") for the Canon Porwershot G9 which, when selected in RT, corrects for both the lens geometrical distortion and vignetting. So let's select the right profile for my camera: 
 ![](images/part_prof_lcp_dir.png)
 
 ***
 
-* Here's the same photo as above with the proper LCP file selected and applied:  
+* Here's the same photo as above with the proper LCP file selected and applied. Notice that the lines are now straight and that the mild light fall off at the edges has been corrected:  
 ![](images/part_prof_lcp_applied.png)
 
 ***
 
-* Now that I have selected the LCP file for this particular photo, let's save an RT partial processing profile with *only the lens correction* information, so that it can be later applied to other photos taken with the G9 without changing any other parameter but the LCP selection.  
+Now that I have selected the LCP file for this particular photo, let's save an RT partial processing profile with *only the lens correction* information, so that it can be later applied to other photos taken with the G9 without changing any other parameter but the LCP selection.  
 
 * Step 1: hold the CTLR key and click the "Save current profile" button.
 ![](images/part_prof_save_1.png)
@@ -40,11 +40,28 @@ I have thousands of photos taken with a Canon Powershot G9. I is an oldish (2008
 
 ***
 
-Now that we have a .pp3 file with only the LCP selection information, it's just a matter of creatins a rule to automatically select that partial profile the first time I open a photo taken with the Canon G9. The problem is: I already have a number of rules to select particular profiles fo the G9, and I dont want to change all of those profiles to include the LCP info. What I'm going to do instead is leave my normal rules alone and create a **partial profile rule** that RTPS will apply after the main rule selection. The way RTPS identify a **partial profile rule** is by looking at a **"@Sections"** key within the rule section. A **"@Sections"** key can contain a comma delimited list of .pp3 file section names (remember that RT's .pp3 file format is just text ini file, with a number of sections and keys for RT's processing parameters), or just an asterisk ("*"), meaning any sections found within the processing profile file will be copied to the destination processing profile, overwriting the sactions with the same name rom the full profile selected by the main rule.
+Now that we have a .pp3 file with only the LCP selection information, it's just a matter of creating a rule to automatically select that partial profile the first time I open a photo taken with the Canon G9. The problem is: I already have a number of rules to select particular profiles for the G9, and I don't want to change all of those profiles to include the LCP info. What I'm going to do instead is leave my normal rules alone and create a **partial profile rule** that RTPS will apply after the main rule selection. The way RTPS identifies a rula as a **partial profile** on is by looking for a **"@Sections"** key within the rule section. The **"@Sections"** key can contain a comma-delimited list of .pp3 file _section names_ (remember that RT's .pp3 file format is just text ini file with a number of sections and keys for RT's processing parameters), or just an _asterisk_ ("*"), meaning any sections found within the processing profile file will be copied to the destination processing profile, overwriting the corresponding sections from the full profile selected by the main rule.
   
-Here is a simple partial profile rule to apply the partial processing profile we created in the step above to any photo taken with the "Powershot G9": 
+Here is a simple rule that applies the partial processing profile we created in the step above to any photo taken with the "Powershot G9": 
 ![](images/partial_rule_exmaple.png)
 	
+***
+
+In case you have _more than one_ partial profile rule that matches the Exif keys from a particular photo, you may want to define the _order_ in which they're applied by RTPS so that important sections from a particular .pp3 file don't get inadvertently overwritten by another profile. In this case, you can assign a "_rank_" to each rule. A rank is just any integer value that you set via the optional "**@Rank**" key in your rule. All rules have a default rank of "0".  RTPS guarantees that the highest-ranked rules are applied after the lowest-ranked ones. For example, given the two rules below:
+
+    [Lens Profiles\Canon G9 - Lens.pp3]
+    @Sections=*
+    @Rank=10
+    Canon Model ID=PowerShot G9
+
+    [Noise Profiles\high_noise_partial.pp3]
+    @Sections=*
+    @Rank=1
+    Canon Model ID=PowerShot G9
+    ISO=400 ~ *
+
+The "_Canon G9 - Lens.pp3_" will be applied after the "_high_noise_partial.pp3_" because it has a higher rank. This way, even if the "_high_noise_partial.pp3_" happens to have been saved with an LCP profile set, that information will be overridden by the one set in the "_Canon G9 - Lens.pp3_" file. 
+
 ***
 
 Previous page: [[Creating rules|Creating-Rules]]
