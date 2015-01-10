@@ -1,7 +1,7 @@
 This section explains how to set up *partial profile rules*. The main differences between "normal" (*full profiles*) rules and "partial profile rules" are:
 * They are always applied **after** the main processing profile selection
 * They are applied in a **cascading** way, that is, they're not mutually exclusive, so that as many *matching* partial profile rules as found by RTPS will be applied
-* The rules can be "**ranked**" so that they're applied in a particular sequence should there be more than one matching rule
+* The rules can be "**ranked**" so that they are applied in a particular sequence should there be more than one matching rule
 * A section or list of sections from the .pp3 file can be specified for the rule, so that only those sections from the matching processing profile will be copied to the destination profile.
 
 ***
