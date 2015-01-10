@@ -44,6 +44,14 @@ Now that we have a .pp3 file with only the LCP selection information, it's just 
   
 Here is a simple rule that applies the partial processing profile we created in the step above to any photo taken with the "Powershot G9": 
 ![](images/partial_rule_exmaple.png)
+
+***
+
+In most cases, having "_@Sections=*_" is best, assuming the processing profile selected by your rule is in fact a partial one (one with just a number of selected sections, not the full set used by RT). However, if you want to further restrict which sections are applied by a partial processing rule, you can specify a comma-delimited list of .pp3 sections so that RTPS will only copy those sections to the destination profile, and not any others that there may be saved within the file.
+
+    [Lens Profiles\Canon G9 - Lens.pp3]
+    @Sections=LensProfile,Distortion
+    Canon Model ID=PowerShot G9
 	
 ***
 
