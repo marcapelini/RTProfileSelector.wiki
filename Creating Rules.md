@@ -127,4 +127,4 @@ The basic rule format (KEY=VALUE) provides for comparison of the **exact** value
 
 Previous page: [[Integrating with RawTherapee|Integrating-with-RawTherapee]]
 
-Next page: [[ISO Profiles|ISO-profiles]]
+Next page: [[Partial-Profile-Rules|Partial-Profile-Rules]]

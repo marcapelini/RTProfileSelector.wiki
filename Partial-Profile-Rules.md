@@ -1,0 +1,52 @@
+This section explains hot to set up *partial profile rules*. The main differences between "normal" (*full profiles*) rules and "partial profile rules" are:
+* They are always applied **after** the main processing profile selection
+* They are applied in a cascading way, that is, they're not mutually exclusive, so that as many **matching** partial profile rules as found by RTPS will be applied
+* The rules can be "ranked" so that they're applied in a particular sequence should there be more than one matching rule
+* A section or list of sections from the .pp3 file can be specified in the rule, so that only those sections from the matching processing profile will be copied to the destination profile.
+
+***
+
+### Example: selecting an appropriate LCP profile for a campact camera model
+
+The steps for creating a partial profile rule are the same as for normal rules, so below I will focus on a practical example of how such a rule can be used.  Although this example focus on the automatic selection of an LCP profile for a particular camera, the concept is not specific to lens settings: any suitable set of Exif keys and partial .pp3 profiles can be used, just as with normal rules.   
+
+***
+
+I have thousands of photos taken with a Canon Powershot G9. I is an oldish (2008) compact camera, which din't automatically correct for lens distortion, chromatic aberration and vigneting.  Here's a photo taken at the lens' widest setting, showing its typical barrel distortion. Notice that the lens correction controls in RT have assumed their default values, that is, no correction is being applied: 
+![](images/part_prof_no_lcp.png)
+
+***
+
+* I have downloaded an LCP ("lens correction profile") for the Canon Porwershot G9 which, when selected in RT, corrects both the lens geometrical distortion and vigneting. So let's select the right profile for my camera: 
+![](images/part_prof_lcp_dir.png)
+
+***
+
+* Here's the same photo as above with the proper LCP file selected and applied:  
+![](images/part_prof_lcp_applied.png)
+
+***
+
+* Now that I have selected the LCP file for this particular photo, let's save an RT partial processing profile with *only the lens correction* information, so that it can be later applied to other photos taken with the G9 without changing any other parameter but the LCP selection.  
+
+* Step 1: hold the CTLR key and click the "Save current profile" button.
+![](images/part_prof_save_1.png)
+
+* Step 2: give the partial processing profile any suitable name (I preffer to place my partial profiles in a separate folder, as shown below, but that's just me).
+![](images/part_prof_save_2.png)
+
+* Step 3: save it, selecting only the "Lens correction profile" option.
+![](images/part_prof_save_3.png)
+
+***
+
+Now that we have a .pp3 file with only the LCP selection information, it's just a matter of creatins a rule to automatically select that partial profile the first time I open a photo taken with the Canon G9. The problem is: I already have a number of rules to select particular profiles fo the G9, and I dont want to change all of those profiles to include the LCP info. What I'm going to do instead is leave my normal rules alone and create a **partial profile rule** that RTPS will apply after the main rule selection. The way RTPS identify a **partial profile rule** is by looking at a **"@Sections"** key within the rule section. A **"@Sections"** key can contain a comma delimited list of .pp3 file section names (remember that RT's .pp3 file format is just text ini file, with a number of sections and keys for RT's processing parameters), or just an asterisk ("*"), meaning any sections found within the processing profile file will be copied to the destination processing profile, overwriting the sactions with the same name rom the full profile selected by the main rule.
+  
+Here is a simple partial profile rule to apply the partial processing profile we created in the step above to any photo taken with the "Powershot G9": 
+![](images/partial_rule_exmaple.png)
+	
+***
+
+Previous page: [[Creating rules|Creating-Rules]]
+
+Next page: [[ISO Profiles|ISO-profiles]]

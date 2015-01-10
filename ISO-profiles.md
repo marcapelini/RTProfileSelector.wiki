@@ -48,6 +48,6 @@ Here's an example for my Panasonic GM1:
 
 ***
 
-Previous page: [[Creating rules|Creating-Rules]]
+Previous page: [[Partial-Profile-Rules|Partial-Profile-Rules]]
 
 Next page: [[Creating your own lens distortion profiles|Lens-correction-profiles]]
