@@ -59,7 +59,7 @@ In most cases, having "_@Sections=*_" as in the rule above is the way to go, ass
 	
 ***
 
-**Ranking rules: defining the order in whil partial profile rules are applied**
+**Ranking rules: defining the order in which partial profile rules are applied**
 
 In case you have _more than one_ partial profile rule that matches the Exif keys from a particular photo, you may want to define the _order_ in which they're applied by RTPS so that important sections from a particular .pp3 file don't get inadvertently overwritten by another profile. In this case, you can assign a "_rank_" to each rule. A rank is just any integer value that you set via the optional "**@Rank**" key in your rule. All rules have a default rank of "0".  RTPS guarantees that the highest-ranked rules are applied after the lowest-ranked ones. For example, given the two rules below:
 
