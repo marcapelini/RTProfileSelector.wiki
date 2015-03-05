@@ -139,7 +139,7 @@ The basic rule format (_KEY_=_VALUE_) provides for comparison of the **exact** v
 * **Value list**: Defines a list of possible values to be matched for a field.  Each values must be separated by a "|" (pipe) character. The items themselves can be simple values or any combination the above negation or range operators.
  * Matches cameras DMC-GM1 or DMC-GX1 or DMC-GX7:
 
-    Camera Model Name=DMC-GM1_|_DMC-GX1_|_DMC-GX7	
+    Camera Model Name=DMC-GM1|DMC-GX1|DMC-GX7	
 	
 ***
 
