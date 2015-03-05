@@ -7,11 +7,11 @@
 
 * Unpack the source to a folder on your computer:
  * On my Windows computer I have unzipped the "source" at "**C:\RTProfileSelector**"
- * On my Linux computer I have unzipped the "source" at "**/home/mc/Tools**" ("mc" is my username on the Ubuntu machine)
+ * On my Linux computer I have unzipped the "source" at "**~/Tools/RTProfileSelector**" 
 
 ***
 
-* For Windows, just place **RTProfileSelector.exe** in root of the folder where you extracted the "source" zip file (in the example above, that would be "**C:\RTProfileSelector**")
+* For Windows, just copy the executable **RTProfileSelector.exe** to the same folder where you extracted the "source" zip file (in the example above, that would be "**C:\RTProfileSelector**")
 
 * For Linux (Ubuntu), you will have to compile the source and copy the executable binary to the same folder where the configuration (_.ini_) files are located.
 
@@ -24,7 +24,7 @@
 
     $ g++ -Wall -std=c++0x  RTProfileSelector.cpp -o RTProfileSelector
 
-  This will generate **RTProfileSelector** executable, which you will have to copy to the folder where you placed the configuration files.
+  This will generate the **RTProfileSelector** executable, which you will have to copy to the folder where you placed the configuration files.
 
 ![](images/ubuntu_src_dir.png)
 
