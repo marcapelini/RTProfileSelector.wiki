@@ -4,10 +4,9 @@ Rules are defined in a file named **RTProfileSelectorRules.ini**. RTProfileSelec
 
 Besides simply matching the keys to the exact values from the Exif information, as of RTPS 1.0.2 you can also define more complex rules: you can _negate_ a value, compare _numeric ranges_, and _lists of values_.  See notes at the bottom of this page.
 
-There can be as many sections in **RTProfileSelectorRules.ini** as you wish, and you can have more than one section with the same name, but with a different set of Exif fields (that is, different rules), if you want to set up the same profile for use with different cameras, or for a different combination of Exif fields.
+There can be as many sections in **RTProfileSelectorRules.ini** as you wish, and you can have more than one section with the same name, but with a different set of Exif fields (that is, different rules), if you want to apply the same profile for different combinations of Exif fields.
 
-There can be as many fields in a single rule section as you wish. If there are different rules which match a particular image file, RTPS will pick up the most restrictive one, that is, the one with the greater number of 
-filtering fields. 
+There can be as many fields in a single rule section as you wish. If there are different rules which match a particular image file, RTPS will pick up the **most restrictive** one, that is, the one with the **largest number of fields**. 
 
 ***
 
@@ -102,7 +101,7 @@ If you really want to make sure our rule is working, you may close RawTherapee, 
 
 ### Complex Rules
 
-The basic rule format (_KEY_=_VALUE_) provides for comparison of the **exact** value declared to the corresponding value taken from an image file.  When you declare several lines in a rule, they are evaluated one by one, and the rule is considered as a match if all entries (that is, and AND logical operation) are matched. To alow for sightly more flexible rules, as of release 1.0.2 RTPS also supports the following extensions:
+The basic rule format (_KEY_=_VALUE_) provides for comparison of the **exact** value declared to the corresponding value taken from an image file.  When you declare several lines in a rule, they are evaluated one by one, and the rule is considered as a match if **all entries** (that is, an **AND** logical operation) are matched. To alow for sightly more flexible rules, as of release 1.0.2 RTPS also supports the following extensions:
 * **Negating**: If the value is preceded by an "**!**" (exclamation sign), the expression is TRUE if the Exif value is different from the one declared.
  * Matches any camera except the **DMC-GM1**:
 
