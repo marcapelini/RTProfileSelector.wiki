@@ -3,7 +3,7 @@ This section explains how to set up *partial profile rules*. The main difference
 * They are applied in a **cascading** way, that is, they're not mutually exclusive, so that as many *matching* partial profile rules as found by RTPS will be applied
 * The rules can be "**ranked**" so that they are applied in a particular order should there be more than one matching rule
 * A section or **list of sections** from the _.pp3_ file may be specified for the rule, so that only those sections from the matching processing profile will be merged into the destination profile.
-* As of release 1.0.4, any keys found in a section from a selected partial profile are now **merged** into the corresponding section from the existing profile. Previous behaviour was to replace the whole section.
+* As of release 1.0.4 (see #2), any keys found in a section from a selected partial profile are now **merged** into the corresponding section from the existing profile. Previous behaviour was to replace the whole section.
 
 ***
 
