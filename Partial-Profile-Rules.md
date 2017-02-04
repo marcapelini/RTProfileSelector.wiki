@@ -7,7 +7,7 @@ This section explains how to set up *partial profile rules*. The main difference
 
 ***
 
-### Example: selecting an appropriate LCP profile for a campact camera model
+### Example: selecting an appropriate LCP profile for a compact camera model
 
 The steps for creating a partial profile rule are the same as for normal rules, so below I will focus on a practical example of how such a rule can be used.  Although this example deals with the automatic selection of an LCP profile for a particular camera, the concept is not specific to lens settings: any suitable set of Exif keys and partial .pp3 profiles can be used, just as with normal rules.   
 
