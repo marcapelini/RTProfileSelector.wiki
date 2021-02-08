@@ -8,6 +8,14 @@ There can be as many sections in **RTProfileSelectorRules.ini** as you wish, and
 
 There can be as many fields in a single rule section as you wish. If there are different rules which match a particular image file, RTPS will pick up the **most restrictive** one, that is, the one with the **largest number of fields**. 
 
+**Tip:**
+ * While creating your rules, you may want to take a look at the file **RTProfileSelector.log** (located in the same folder as the RTProfileSelector executable). The log file is updated every time RTPS is run, and there you will find information about which profile was selected, what .pp3 file was created and where, and any errors that may have occurred. Example:
+```
+RT key file: /home/mc/.cache/RawTherapee5-dev/CPB_temp_1.txt
+Calling exiftool: exiftool -t -m -q "/media/mc/bkp_interno/Camera/2011/Ferias_2011-03-19_30/P1030431.RW2" > /home/mc/.cache/RawTherapee5-dev/P1030431.txt
+Base profile file selected: /home/mc/.config/RawTherapee5-dev/profiles/Default.pp3
+```
+
 ***
 
 ### Creating a rule
@@ -19,8 +27,6 @@ The principle is simple:
 * Create a rule in RPPS's rules file, associating a given custom profile to a set of Exif keys and values, so that any of your photos whose Exif matches the same criterion will be assigned the same processing profile
 
 Let's go through all this one step at a time. To better follow this part of the tutorial, I suggest you use the sample photo (_P1090268.RW2_) which I have provided in the project's "**samples**" folder. Though nothing of artistic value, it was taken with my Panasonic GM1 set to monochrome, and that's the base for the rule we will be creating.
-
-**Tip**: while creating a new rule, you may want to take a look at the log file (named **RTProfileSelector.log**, in the same folder as the RTProfileSelector executable).  The log file is updated every time RTPS is run, and there you will find information about which profile was selected, what .pp3 file was created and where, and any errors that may have occurred. 
 
 ***
 
