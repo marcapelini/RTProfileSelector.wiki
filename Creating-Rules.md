@@ -20,6 +20,8 @@ The principle is simple:
 
 Let's go through all this one step at a time. To better follow this part of the tutorial, I suggest you use the sample photo (_P1090268.RW2_) which I have provided in the project's "**samples**" folder. Though nothing of artistic value, it was taken with my Panasonic GM1 set to monochrome, and that's the base for the rule we will be creating.
 
+**Tip**: while creating a new rule, you may want to take a look at the log file (named **RTProfileSelector.log**, in the same folder as the RTProfileSelector executable).  The log file is updated every time RTPS is run, and there you will find information about which profile was selected, what .pp3 file was created and where, and any errors that may have occurred. 
+
 ***
 
 * In RTPS's installation folder, open the file **RTProfileSelector.ini** with a text editor and enable the **ViewExifKeys** entry (be sure to save it before next step). Note: you only need this to have access to the Exif fields for the particular image you want to create the rule for, so you will probably want to **disable** it again once you're done with creating the rule.  
@@ -27,7 +29,7 @@ Let's go through all this one step at a time. To better follow this part of the 
 
 ***
 
-* Open the **provided sample** raw file with RawTherapee.  If everything went right, a text editor window should open with the contents of a text file showing the Exif keys and values extracted from the photo:
+* Open the **provided sample** raw file with RawTherapee.  If everything has gone as expected, a text editor window should open with the contents of a text file showing the Exif keys and values extracted from the photo:
 
 ![](images/exif_fields.png)
 
@@ -67,7 +69,7 @@ Simple and yet flexible!
 
 Of course, our rule will only work if we have a matching profile, but chances are you don't have one named "Generic BW", so in the steps above you must have seen the colour version of the sample photo. So, let's now go through the process of making the custom profile needed for the rule we've just created:
 
-* Open the provided raw file and manually assign one of the bundled BW profiles:
+* Open the provided raw file in RawTherapee and manually assign one of its bundled BW profiles:
 
 ![](images/br_prof_sel.png)
 
@@ -95,7 +97,7 @@ Voilà! It should be B&W again.
 
 ![](images/bw_version.png)
 
-If you really want to make sure our rule is working, you may close RawTherapee, delete the sidecar **P1090268.RW2.pp3** file from the folder, run RT once again and see that the image opens in black and white.
+If you really want to make sure your rule is working, you may close RawTherapee, delete the sidecar **P1090268.RW2.pp3** file from the folder, run RT once again and see that the image opens in black and white.
 
 ***
 
@@ -136,7 +138,7 @@ The basic rule format (_KEY_=_VALUE_) provides for comparison of the **exact** v
 
     Focal Length= 40 mm ~ *
 
-* **Value list**: Defines a list of possible values to be matched for a field.  Each values must be separated by a "|" (pipe) character. The items themselves can be simple values or any combination the above negation or range operators.
+* **Value list**: Defines a list of possible values to be matched for a field.  Each value must be separated by a "|" (pipe) character. The items themselves can be simple values or any combination the above negation or range operators.
  * Matches cameras DMC-GM1 or DMC-GX1 or DMC-GX7:
 
     Camera Model Name=DMC-GM1|DMC-GX1|DMC-GX7	
