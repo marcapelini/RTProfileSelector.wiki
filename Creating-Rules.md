@@ -105,41 +105,41 @@ If you really want to make sure your rule is working, you may close RawTherapee,
 
 The basic rule format (_KEY_=_VALUE_) provides for comparison of the **exact** value declared to the corresponding value taken from an image file.  When you declare several lines in a rule, they are evaluated one by one, and the rule is considered as a match if **all entries** (that is, an **AND** logical operation) are matched. To alow for sightly more flexible rules, as of release 1.0.2 RTPS also supports the following extensions:
 * **Negating**: If the value is preceded by an "**!**" (exclamation sign), the expression is TRUE if the Exif value is different from the one declared.
- * Matches any camera except the **DMC-GM1**:
+  * Matches any camera except the **DMC-GM1**:
 
     Camera Model Name=!DMC-GM1
 
- * Matches any white balance setting different from "Auto":	
+  * Matches any white balance setting different from "Auto":	
 
     White Balance=!Auto	
 
 * **Numeric range**: If a particular field is convertible to a number (e.g.: "Focal Lengh", "ISO", "Aperture", "Exposure Time"), you can use the "\~" (tilde) character to define a range of values to be matched. The lower value for the range must be on the left side of the "\~", and the greater on the right side. 
- * Matches any aperture value between (and including) 3.0 and 4.5:
+  * Matches any aperture value between (and including) 3.0 and 4.5:
 
     Aperture=3.0~4.5 
 
- * Matches any focal length value between (and including) 22 mm and 40 mm:
+  * Matches any focal length value between (and including) 22 mm and 40 mm:
 
     Focal Length=22 mm ~ 40 mm
 
- * Matches any exposure time between (and including) 1/1000s and 1/500 (remember 1/1000 is less than 1/500!):	
+  * Matches any exposure time between (and including) 1/1000s and 1/500 (remember 1/1000 is less than 1/500!):	
 
     Exposure Time=1/1000 ~ 1/500	
 
- * Matches any ISO value **not between** (notice the _!_ operator) 400 and 640:
+  * Matches any ISO value **not between** (notice the _!_ operator) 400 and 640:
 
     ISO=!400~640 
 
- * Matches any aperture less than or equal to 3.0:
+  * Matches any aperture less than or equal to 3.0:
 
     Aperture= * ~ 3.0
 
- * Matches any focal length greater than or equal to 40 mm:
+  * Matches any focal length greater than or equal to 40 mm:
 
     Focal Length= 40 mm ~ *
 
 * **Value list**: Defines a list of possible values to be matched for a field.  Each value must be separated by a "|" (pipe) character. The items themselves can be simple values or any combination the above negation or range operators.
- * Matches cameras DMC-GM1 or DMC-GX1 or DMC-GX7:
+  * Matches cameras DMC-GM1 or DMC-GX1 or DMC-GX7:
 
     Camera Model Name=DMC-GM1|DMC-GX1|DMC-GX7	
 	
