@@ -5,6 +5,17 @@ This section explains how to set up *partial profile rules*. The main difference
 * A section or **list of sections** from the _.pp3_ file may be specified for the rule, so that only those sections from the matching processing profile will be merged into the destination profile.
 * As of release 1.0.4 (see [#2](https://github.com/marcapelini/RTProfileSelector/issues/2)), any keys found in a section from a selected partial profile are now **merged** into the corresponding section from the existing profile. Previous behaviour was to replace the whole section.
 
+**Tip**: 
+ * While creating your partial rules, you may want to take a look at the log file (named RTProfileSelector.log, in the same folder as the RTProfileSelector executable). The log file is updated every time RTPS is run, and there you will find information about which profile was selected, which partial profiles were applied (and in which order), what .pp3 file was created and where, and any errors that may have occurred. Example:
+
+    RT key file: /home/mc/.cache/RawTherapee5-dev/CPB_temp_1.txt
+    Calling exiftool: exiftool -t -m -q "/media/mc/bkp_interno/Camera/2011/Ferias_2011-03-19_30/P1030431.RW2" > /home/mc/.cache/RawTherapee5-dev/P1030431.txt
+    Base profile file selected: /home/mc/.config/RawTherapee5-dev/profiles/Default.pp3
+    Including partial profile: /home/mc/.config/RawTherapee5-dev/profiles/Camera Specific/GF1 - basic.pp3
+    Including partial profile: /home/mc/.config/RawTherapee5-dev/profiles/Lens Profiles/lens_auto_correction.pp3
+
+ * You may also want to check which entries in the final profile came from which partial rule.  As of release 1.0.5, this can be done  
+
 ***
 
 ### Example: selecting an appropriate LCP profile for a compact camera model
