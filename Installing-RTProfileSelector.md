@@ -9,7 +9,7 @@
  * On my Windows computer I have unzipped the "source" at "**C:\RTProfileSelector**"
  * On my Linux computer I have unzipped the "source" at "**~/Tools/RTProfileSelector**" 
 
-**Important**: since RTProfileSelector writes log and debug files into its own "installation" folder, for both Windows and Linux, it must be guaranteed that the application has _full read/write access_ to said folder. Thus, (for example) on Windows it's generally inadvisable to place **RTProfileSelector.exe** within the system "Program Files" folder. Same concept applies to Linux, in case the current user doesn't have write access to the folder where the RTProfileSelector binary resides.
+**Important**: since RTProfileSelector writes log and debug files into its own "installation" folder, for both Windows and Linux, it must be guaranteed that the application has _full read/write access_ to said folder. Thus, (for example) on Windows it's generally inadvisable to place **RTProfileSelector.exe** within the system's "Program Files" folder. Same concept applies to Linux, in case the current user doesn't have write access to the folder where the RTProfileSelector binary resides.
 
 *** 
 
