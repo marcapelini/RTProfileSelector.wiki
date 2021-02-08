@@ -89,7 +89,7 @@ Now that you have a "**Generic BW**" custom profile, we can check that our rule 
 
 ![](images/colour_version.png)
 
-* Now you can force RTPS run on the image again, by right-clicking on the thumbnail and selecting "Processing profile operations|Custom Profile Builder":
+* Now you can force RTPS run on the image again, by right-clicking on the thumbnail and selecting "Processing profile operations|Reset to default":
 
 ![](images/call_rtps.png)
 
