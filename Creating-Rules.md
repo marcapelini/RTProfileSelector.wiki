@@ -113,7 +113,7 @@ The basic rule format (_KEY_=_VALUE_) provides for comparison of the **exact** v
 
     White Balance=!Auto	
 
-* **Numeric range**: If a particular field is convertible to a number (e.g.: "Focal Lengh", "ISO", "Aperture", "Exposure Time"), you can use the "~" (tilde) character to define a range of values to be matched. The lower value for the range must be on the left side of the "~", and the greater on the right side. 
+* **Numeric range**: If a particular field is convertible to a number (e.g.: "Focal Lengh", "ISO", "Aperture", "Exposure Time"), you can use the "\~" (tilde) character to define a range of values to be matched. The lower value for the range must be on the left side of the "\~", and the greater on the right side. 
  * Matches any aperture value between (and including) 3.0 and 4.5:
 
     Aperture=3.0~4.5 
